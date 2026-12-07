@@ -4,13 +4,13 @@
   <img alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
 </p>
 
-### Software engineer in Bandung · Laravel, AI integration, n8n
+### Full-stack software engineer in Bandung · AI products, web and desktop apps
 
-I work at Lunaray Beauty Factory and build web apps end to end with Laravel: AI features such as chatbots grounded in real data and n8n automations, Midtrans payments, and technical SEO so sites can be read by search engines and AI assistants. I also take freelance work: company websites, e-commerce and dashboards for government offices.
+I work at Lunaray Beauty Factory, where I build AI products for the beauty industry end to end, such as the AI Skin Analyzer we ran at Cosmobeauté Indonesia and ICI 2026, AI assistants grounded in company data, and n8n automations. I pick the stack per project: React, Next.js and Node.js, Laravel when a PHP back end fits, Python for machine learning, and Rust with Tauri for desktop tools. I also take freelance work: company websites, e-commerce and dashboards for government offices.
 
 Outside work I run two short-video channels, [Sebab Sejarah](https://www.youtube.com/@SebabSejarah) (history and science behind the news) and [Receh Tapi Ilmiah](https://www.youtube.com/@RecehTapiIlmiah) (everyday science). Every video is built in code with React and Remotion.
 
-**Stack:** Laravel · PHP · MySQL · JavaScript · React · Node.js · Tailwind CSS · n8n · Figma · Remotion
+**Stack:** JavaScript · React · Next.js · Node.js · Laravel · PHP · MySQL · Python · Rust (Tauri) · Docker · n8n · Gemini API · Figma · Remotion
 
 📍 Bandung, West Java, Indonesia
 
