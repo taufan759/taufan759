@@ -33,4 +33,4 @@ Outside work I run two short-video channels, [Sebab Sejarah](https://www.youtube
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/taufanhs) · [Medium](https://medium.com/@taufan759) · [Portfolio](https://taufanakbr.my.id) · [Blog](https://taufanakbr.my.id/en/blog) · [Email](mailto:taufan759@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/taufanakbr) · [Medium](https://medium.com/@taufan759) · [Portfolio](https://taufanakbr.my.id) · [Blog](https://taufanakbr.my.id/en/blog) · [Email](mailto:taufan759@gmail.com)
