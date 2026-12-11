@@ -9,7 +9,7 @@
 I pick the stack per project: Laravel, React, Next.js and Node.js on the web, Python for data and machine learning, and Rust with Tauri for desktop tools. At Lunaray Beauty Factory I build the group’s web platforms:
 
 - **[Ray Academy](https://rayacademy.id)**, an LMS with chapter tests, AI-assisted essay grading, Midtrans payments and QR-ticketed events
-- **[JagoMarketing.ai](https://jagomarketing.ai)**, a news portal that went from Figma to production in 34 commits, with a chatbot that answers from its own articles
+- **[JagoMarketing.ai](https://jagomarketing.ai)**, a news portal that went from Figma to a live site in one day, with a chatbot that answers from its own articles
 - **[Kosmetik AI](https://kosmetik.ai)** with the WikiBeauty knowledge base, plus sister sites like halalbeauty.id and jagobranding.id
 
 I also make the group’s sites readable by search engines and AI assistants (structured data, sitemaps, llms.txt, IndexNow), and lunaray.id now gets cited by ChatGPT. With the IT team I help on our AI tools and present them to customers at industry events. Freelance since 2024: company websites, e-commerce and dashboards for government offices.
