@@ -4,13 +4,23 @@
   <img alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
 </p>
 
-### Software engineer in Bandung · web platforms and AI search (SEO, AEO, GEO)
+### Software engineer in Bandung · Laravel and full-stack web · AI search (SEO, AEO, GEO)
 
-At Lunaray Beauty Factory I build the group’s web platforms and make them readable by search engines and AI assistants: structured data, sitemaps, llms.txt and IndexNow, so brands like lunaray.id get cited by ChatGPT and other assistants. I also build content and article sites (jagobranding.id, kosmetik.ai and more), an affiliate store, a course platform and chatbots grounded in company data, and I present the team’s AI tools to customers at industry events. I pick the stack per project: Laravel, React, Next.js and Node.js on the web, Python for machine learning, and Rust with Tauri for desktop tools. I also take freelance work: company websites, e-commerce and dashboards for government offices.
+Most of what I build is in Laravel. At Lunaray Beauty Factory I build the group’s web platforms:
 
-Outside work I run two short-video channels, [Sebab Sejarah](https://www.youtube.com/@SebabSejarah) (history and science behind the news) and [Receh Tapi Ilmiah](https://www.youtube.com/@RecehTapiIlmiah) (everyday science). Every video is built in code with React and Remotion.
+- **[Ray Academy](https://rayacademy.id)**, an LMS with chapter tests, AI-assisted essay grading, Midtrans payments and QR-ticketed events
+- **[JagoMarketing.ai](https://jagomarketing.ai)**, a news portal that went from Figma to production in 34 commits, with a chatbot that answers from its own articles
+- **[Kosmetik AI](https://kosmetik.ai)** with the WikiBeauty knowledge base, plus sister sites like halalbeauty.id and jagobranding.id
 
-**Stack:** PHP · Laravel · JavaScript · React · Next.js · Node.js · MySQL · Python · Rust (Tauri) · Docker · n8n · Figma · Remotion
+I also make the group’s sites readable by search engines and AI assistants (structured data, sitemaps, llms.txt, IndexNow), and lunaray.id now gets cited by ChatGPT. With the IT team I help on our AI tools and present them to customers at industry events. Freelance since 2024: company websites, e-commerce and dashboards for government offices.
+
+On my own time:
+
+- [CutKit](https://github.com/taufan759/cutkit-app), [VoiceKit](https://github.com/taufan759/voicekit-app), [PDFKit](https://github.com/taufan759/pdfkit-app) and [HerdLite](https://github.com/taufan759/herdlite-app), small Windows apps in Rust and Tauri
+- Two short-video channels, [Sebab Sejarah](https://www.youtube.com/@SebabSejarah) and [Receh Tapi Ilmiah](https://www.youtube.com/@RecehTapiIlmiah), where every video is rendered from code with React and Remotion
+- Lisa, a self-hosted WhatsApp AI agent that posts job listings, weather and market updates to a few group chats
+
+**Stack:** Laravel · PHP · MySQL · JavaScript · React · Next.js · Node.js · Python · Rust (Tauri) · Docker · n8n · Figma · Remotion
 
 📍 Bandung, West Java, Indonesia
 
