@@ -4,9 +4,9 @@
   <img alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
 </p>
 
-### Software engineer in Bandung · Laravel and full-stack web · AI search (SEO, AEO, GEO)
+### Full-stack software engineer in Bandung · web platforms and AI search (SEO, AEO, GEO)
 
-Most of what I build is in Laravel. At Lunaray Beauty Factory I build the group’s web platforms:
+I pick the stack per project: Laravel, React, Next.js and Node.js on the web, Python for data and machine learning, and Rust with Tauri for desktop tools. At Lunaray Beauty Factory I build the group’s web platforms:
 
 - **[Ray Academy](https://rayacademy.id)**, an LMS with chapter tests, AI-assisted essay grading, Midtrans payments and QR-ticketed events
 - **[JagoMarketing.ai](https://jagomarketing.ai)**, a news portal that went from Figma to production in 34 commits, with a chatbot that answers from its own articles
@@ -20,7 +20,7 @@ On my own time:
 - Two short-video channels, [Sebab Sejarah](https://www.youtube.com/@SebabSejarah) and [Receh Tapi Ilmiah](https://www.youtube.com/@RecehTapiIlmiah), where every video is rendered from code with React and Remotion
 - Lisa, a self-hosted WhatsApp AI agent that posts job listings, weather and market updates to a few group chats
 
-**Stack:** Laravel · PHP · MySQL · JavaScript · React · Next.js · Node.js · Python · Rust (Tauri) · Docker · n8n · Figma · Remotion
+**Stack:** JavaScript · React · Next.js · Node.js · PHP · Laravel · MySQL · Python · Rust (Tauri) · Docker · n8n · Figma · Remotion
 
 📍 Bandung, West Java, Indonesia
 
