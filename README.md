@@ -1,30 +1,35 @@
-# Hi there, I'm Muhammad Taufan Akbar 👋
+# Muhammad Taufan Akbar
 
-<p align="center">
-  <img alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
-</p>
+Full-stack software engineer in Bandung, Indonesia. I build web platforms and make them readable by search engines and AI assistants (SEO, AEO, GEO).
 
-### Full-stack software engineer in Bandung · web platforms and AI search (SEO, AEO, GEO)
+I pick the stack per project: Laravel, React, Next.js and Node.js on the web, Python for data work, Rust with Tauri for desktop tools.
 
-I pick the stack per project: Laravel, React, Next.js and Node.js on the web, Python for data and machine learning, and Rust with Tauri for desktop tools. At Lunaray Beauty Factory I build the group’s web platforms:
+## Work
 
-- **[Ray Academy](https://rayacademy.id)**, an LMS with chapter tests, AI-assisted essay grading, Midtrans payments and QR-ticketed events
-- **[JagoMarketing.ai](https://jagomarketing.ai)**, a news portal that went from Figma to a live site in one day, with a chatbot that answers from its own articles
-- **[Kosmetik AI](https://kosmetik.ai)** with the WikiBeauty knowledge base, plus sister sites like halalbeauty.id and jagobranding.id
+At Lunaray Beauty Factory I build and run the group's web platforms:
 
-I also make the group’s sites readable by search engines and AI assistants (structured data, sitemaps, llms.txt, IndexNow), and lunaray.id now gets cited by ChatGPT. With the IT team I help on our AI tools and present them to customers at industry events. Freelance since 2024: company websites, e-commerce and dashboards for government offices.
+- [Ray Academy](https://rayacademy.id): an LMS with chapter tests, AI-assisted essay grading, Midtrans payments and QR-ticketed events
+- [JagoMarketing.ai](https://jagomarketing.ai): a news portal that went from Figma to a live site in one day, with a chatbot that answers from its own articles
+- [Kosmetik AI](https://kosmetik.ai) and the WikiBeauty knowledge base, plus sister sites like halalbeauty.id and jagobranding.id
 
-On my own time:
+I also handle structured data, sitemaps, llms.txt and IndexNow across those sites. lunaray.id is now cited in ChatGPT answers. Freelance since 2024: company sites, e-commerce and dashboards for government offices.
 
-- [CutKit](https://github.com/taufan759/cutkit-app), [VoiceKit](https://github.com/taufan759/voicekit-app), [PDFKit](https://github.com/taufan759/pdfkit-app) and [HerdLite](https://github.com/taufan759/herdlite-app), small Windows apps in Rust and Tauri
-- Two short-video channels, [Sebab Sejarah](https://www.youtube.com/@SebabSejarah) and [Receh Tapi Ilmiah](https://www.youtube.com/@RecehTapiIlmiah), where every video is rendered from code with React and Remotion
-- Lisa, a self-hosted WhatsApp AI agent that posts job listings, weather and market updates to a few group chats
+## Open source
 
-**Stack:** JavaScript · React · Next.js · Node.js · PHP · Laravel · MySQL · Python · Rust (Tauri) · Docker · n8n · Figma · Remotion
+- [taskdeskdev/taskdesk#2738](https://github.com/taskdeskdev/taskdesk/pull/2738): usage rows were lost when the service stopped during a 20-second write delay
+- [spatie/robots-txt#99](https://github.com/spatie/robots-txt/pull/99): `whyDisallows()` gave no reasons for paths blocked by wildcard rules or for full URLs
 
-📍 Bandung, West Java, Indonesia
+## Side projects
 
-## GitHub Activity
+- [HerdLite](https://github.com/taufan759/herdlite-app): a 2.5 MB replacement for Laravel Herd on Windows, written in Rust
+- [CutKit](https://github.com/taufan759/cutkit-app), [VoiceKit](https://github.com/taufan759/voicekit-app), [PDFKit](https://github.com/taufan759/pdfkit-app): small offline desktop apps in Tauri
+- [content-dashboard](https://github.com/taufan759/content-dashboard): schedules and uploads YouTube Shorts through the YouTube API, with daily stats in one offline HTML file
+- Two short-video channels, [Sebab Sejarah](https://www.youtube.com/@SebabSejarah) and [Receh Tapi Ilmiah](https://www.youtube.com/@RecehTapiIlmiah). Every video is rendered from code with React and Remotion
+- A self-hosted WhatsApp agent that posts job listings, weather and market updates to a few group chats
+
+**Stack:** JavaScript, TypeScript, React, Next.js, Node.js, PHP, Laravel, MySQL, Python, Rust (Tauri), Docker, n8n, Remotion
+
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taufan759/taufan759/output/github-snake-dark.svg" />
@@ -32,15 +37,11 @@ On my own time:
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/taufan759/taufan759/output/github-snake.svg" width="100%" />
 </picture>
 
-<br/><br/><br/>
-
 <p align="center">
   <img alt="GitHub stats" width="49%" src="https://raw.githubusercontent.com/taufan759/taufan759/metrics/github-stats.svg" />
   <img alt="Top languages" width="49%" src="https://raw.githubusercontent.com/taufan759/taufan759/metrics/github-languages.svg" />
 </p>
 
-<br/>
-
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/taufanakbr) · [Medium](https://medium.com/@taufan759) · [Portfolio](https://taufanakbr.my.id) · [Blog](https://taufanakbr.my.id/en/blog) · [Email](mailto:taufan759@gmail.com)
+[Portfolio](https://taufanakbr.my.id) · [Blog](https://taufanakbr.my.id/en/blog) · [LinkedIn](https://www.linkedin.com/in/taufanakbr) · [Medium](https://medium.com/@taufan759) · [Email](mailto:taufan759@gmail.com)
