@@ -21,6 +21,7 @@ I also handle structured data, sitemaps, llms.txt and IndexNow across those site
 
 ## Side projects
 
+- [ai-crawler-check](https://github.com/taufan759/ai-crawler-check): shows which AI crawlers (GPTBot, ClaudeBot, PerplexityBot and others) a site's robots.txt lets in, and whether it has an llms.txt
 - [HerdLite](https://github.com/taufan759/herdlite-app): a 2.5 MB replacement for Laravel Herd on Windows, written in Rust
 - [CutKit](https://github.com/taufan759/cutkit-app), [VoiceKit](https://github.com/taufan759/voicekit-app), [PDFKit](https://github.com/taufan759/pdfkit-app): small offline desktop apps in Tauri
 - [content-dashboard](https://github.com/taufan759/content-dashboard): schedules and uploads YouTube Shorts through the YouTube API, with daily stats in one offline HTML file
