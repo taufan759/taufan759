@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Muhammad Taufan Akbar's GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 6, Total Commits  : 2603, Total PRs: 5, Total Issues: 0, Contributed to (last year): 41</desc>
+        <desc id="descId">Total Stars Earned: 6, Total Commits  : 2607, Total PRs: 5, Total Issues: 0, Contributed to (last year): 41</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 193.22962656795855;
+        stroke-dashoffset: 193.2105372214164;
       }
     }
   
