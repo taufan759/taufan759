@@ -16,8 +16,9 @@ I also handle structured data, sitemaps, llms.txt and IndexNow across those site
 
 ## Open source
 
-- [taskdeskdev/taskdesk#2738](https://github.com/taskdeskdev/taskdesk/pull/2738): usage rows were lost when the service stopped during a 20-second write delay
-- [spatie/robots-txt#99](https://github.com/spatie/robots-txt/pull/99): `whyDisallows()` gave no reasons for paths blocked by wildcard rules or for full URLs
+- [dreamshiftdev/dreamshift#2738](https://github.com/dreamshiftdev/dreamshift/pull/2738) (merged): usage rows were lost when the service stopped during a 20-second write delay
+- [spatie/robots-txt#99](https://github.com/spatie/robots-txt/pull/99) (merged): `whyDisallows()` gave no reasons for paths blocked by wildcard rules or for full URLs
+- [spatie/global-ray#86](https://github.com/spatie/global-ray/pull/86): stops the warnings the loader raised on every request under Windows and Laravel Herd
 
 ## Side projects
 
